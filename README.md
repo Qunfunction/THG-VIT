@@ -2,9 +2,7 @@
 
 **Interpretable foundation model for intraoperative third harmonic generation microscopy of lung and central nervous system tumors**
 
-Zequn Sun¹, Yuchen Wu¹, Qiyu Bo¹, Xianghui Wang¹, Zhiqing Zhang¹˒²˒³*, and Shengjiang Chang¹˒³*
-
-*Manuscript submitted.* Asterisks denote corresponding authors.
+*Manuscript submitted.*
 
 ## Encoder and lung classification
 
