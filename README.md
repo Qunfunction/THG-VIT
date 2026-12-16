@@ -13,8 +13,17 @@ Use Python 3.9–3.11. Run the commands in the repository root.
 ```bash
 python -m pip install torch==2.6.0 torchvision==0.21.0 timm==1.0.27 pycocotools==2.0.10 scikit-learn numpy pillow
 ```
+## Pretrained weights
 
-Place `THG-ViT.pth` in this directory or pass `--weights PATH` when training. This file contains the pretrained encoder only. Test and prediction load the complete fine-tuned checkpoint.
+The self-supervised THG-ViT encoder (ViT-B/16) is available for download below.
+
+| Model | Backbone | Download | Extraction Code |
+|-------|----------|----------|-----------------|
+| THG-ViT | ViT-B/16 | [Baidu Netdisk](https://pan.baidu.com/s/1PXpoCcbTW0j5IBpcENnrzQ) | `pube` |
+
+Download `THG-ViT.pth` and place it in the repository root, or specify its path using `--weights PATH` during training.
+
+The released checkpoint contains only the pretrained encoder weights. Testing and inference require task-specific fine-tuned checkpoints.
 
 
 ## Image classification
