@@ -4,7 +4,7 @@
 
 *Manuscript submitted.*
 
-Both workflows fine-tune the same self-supervised THG-ViT encoder. 
+This repository provides the pretrained THG-ViT encoder and fine-tuning code for tissue classification and single-cell analysis, including cell detection, classification and instance segmentation.
 
 ## Setup
 
@@ -39,7 +39,7 @@ python classification.py predict --data new_images --checkpoint lung.pt --out re
 
 ## Cell-SAM v2
 
-Fine-tune the THG-ViT backbone, feature projection and torchvision Mask R-CNN heads jointly for detection, cell classification and instance segmentation. Run the workflow separately for brain and lung data.
+Cell-SAM v2 uses the pretrained THG-ViT encoder for cell detection, classification and instance segmentation. Fine-tune the model separately for brain and lung datasets.
 
 
 
