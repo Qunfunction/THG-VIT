@@ -16,7 +16,5 @@ Run `python classification.py train/` with one subdirectory per lung class (CIS,
 
 `from cell_sam_v2 import cell_sam_v2` and call `model = cell_sam_v2()` to build the instance segmentation example with a THG-ViT backbone and torchvision Mask R-CNN heads. Train the new projection and detection heads before inference. Provide RGB tensors in [0,1] and targets with boxes (xyxy), labels (1 normal, 2 tumor, 3 immune) and binary instance masks. Zero denotes background.
 
-The RPN retains up to 6,000 proposals before NMS and 3,000 after NMS. The final limit is 1,000 instances per image, following [PCA-SAM](https://github.com/Qunfunction/PCA-SAM).
-
 [Lung and pleural biopsy dataset on DataverseNL](https://doi.org/10.34894/ZZYU9M)
 
