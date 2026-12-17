@@ -46,6 +46,7 @@ Cell-SAM v2 uses the pretrained THG-ViT encoder for cell detection, classificati
 Use a separate environment with PyTorch 1.13.1, torchvision 0.14.1, timm 1.0.22, MMEngine 0.10.7, MMCV 2.1.0 and MMDetection 3.3.0. Each data root contains `train/`, `val/`, `test/` and matching COCO JSON files with categories `normal`, `tumor`, `immune`.
 
 ```bash
+python -m pip install --no-build-isolation ./mmdetection
 python -m mmdet_thg.run train --data brain --work-dir work_dirs/brain
 python -m mmdet_thg.run test --data brain --checkpoint work_dirs/brain/epoch_10.pth
 python -m mmdet_thg.run predict --data new_images --checkpoint work_dirs/brain/epoch_10.pth --work-dir results/brain
